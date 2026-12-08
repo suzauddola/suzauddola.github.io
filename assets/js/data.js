@@ -6,7 +6,7 @@
 
 window.SITE_DATA = {
   profile: {
-    name: "Md Suzauddola",
+    name: "Dr. Md Suzauddola",
     nameAlt: "苏加",
     title: "Assistant Professor",
     affiliation: "Department of Computer Science and Engineering, United International University (UIU)",

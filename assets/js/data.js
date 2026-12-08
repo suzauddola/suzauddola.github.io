@@ -18,7 +18,9 @@ window.SITE_DATA = {
       "Deep Learning",
       "Tiny Object Detection",
       "Agricultural AI",
-      "Efficient & Trustworthy AI"
+      "AI for Healthcare",
+      "Efficient & Trustworthy AI",
+      "Agentic AI"
     ],
     bio: [
       "I am an Assistant Professor in the Department of Computer Science and Engineering at United International University (UIU), Bangladesh. I received my Ph.D. (Doctor of Engineering) in Computer Science and Technology from the School of Informatics, Xiamen University, China, where my thesis focused on multi-crop pest recognition using scalable deep learning frameworks and attention mechanisms.",
@@ -31,7 +33,7 @@ window.SITE_DATA = {
 
   // Shown as counters in the header. Update from Google Scholar occasionally.
   stats: [
-    { label: "Citations", value: 505, suffix: "+" },
+    { label: "Citations", value: 593, suffix: "+" },
     { label: "h-index", value: 8 },
     { label: "Publications", value: 13 },
     { label: "Years in CS", value: 10, suffix: "+" }
@@ -75,7 +77,7 @@ window.SITE_DATA = {
     { year: 2021, type: "journal", authors: "Chen J, Zhang Defu*, Suzauddola Md, Nanehkaran YA, Sun Y", title: "Identification of plant disease images via a squeeze-and-excitation MobileNet model and twice transfer learning", venue: "IET Image Processing, 15(5):1115–1127", tags: ["Crop disease", "Transfer learning"] },
     { year: 2021, type: "journal", authors: "Chen J, Zhang Defu*, Suzauddola Md, Zeb A", title: "Identifying crop diseases using attention embedded MobileNet-V2 model", venue: "Applied Soft Computing, 113:107901", tags: ["Crop disease", "Attention"] },
     { year: 2021, type: "journal", authors: "Lei Z, Haq AU, Zeb A, Suzauddola Md, Zhang Defu*", title: "Is the suggested food your desired?: Multi-modal recipe recommendation with demand-based knowledge graph", venue: "Expert Systems with Applications, 186:115708", tags: ["Recommendation", "Knowledge graph"] },
-    { year: 2026, type: "review", authors: "Suzauddola Md, Adnan Zeb, Junde Chen, Defu Zhang*", title: "Detection of Tiny Pests in Complex Agricultural Backgrounds: Efficient Scaled Deep Learning Model", venue: "Applied Intelligence (under review)", tags: ["Tiny object detection"], firstAuthor: true },
+    { year: 2026, type: "review", authors: "Suzauddola Md, Adnan Zeb, Junde Chen, Defu Zhang*", title: "An efficient scaled deep learning model for detection of pests in complex agricultural environments", venue: "Applied Intelligence 56, 562 (2026). https://doi.org/10.1007/s10489-026-07559-6", tags: ["Tiny object detection"], firstAuthor: true },
     { year: 2026, type: "review", authors: "Suzauddola Md, Junde Chen, Defu Zhang*", title: "Attention-Centric Advanced Deep-learning Model for Aphid Detection", venue: "Computers and Electronics in Agriculture (under review)", tags: ["Tiny object detection", "Attention"], firstAuthor: true }
   ],
   myNames: ["Suzauddola Md", "MD Suzauddola", "Md Suzauddola"],
@@ -86,11 +88,12 @@ window.SITE_DATA = {
     { kind: "edu", period: "2020 – 2025", role: "Ph.D., Doctor of Engineering", org: "School of Informatics, Xiamen University", place: "Xiamen, China", text: "Thesis: Research on Multi-Crop Pest Recognition Using Scalable Deep Learning Frameworks and Attention Mechanisms. Supervisor: Prof. Zhang Defu." },
     { kind: "teach", period: "2023", role: "Teaching Assistant", org: "School of Informatics, Xiamen University", place: "Xiamen, China", text: "Curriculum development and teaching support for Computer Vision and C Programming." },
     { kind: "work", period: "2020", role: "Researcher (Computer Vision & NLP)", org: "Romantic (Xiamen) Information Technology Co. Ltd.", place: "Xiamen, China", text: "Implemented text, voice and image translation in an Android app." },
-    { kind: "edu", period: "2018 – 2020", role: "M.Sc. in Computer Science and Technology", org: "Xiamen University", place: "Xiamen, China", text: "Thesis: Detection and Classification of Rice Diseases using Image Processing Techniques. CGPA 3.75 / 4.00." },
-    { kind: "work", period: "2017 – 2018", role: "Jr. System Analyst", org: "Transcom Ltd.", place: "Dhaka, Bangladesh", text: "Led in-house development of web and Android applications and resolved root-level technical issues." },
+    { kind: "edu", period: "2018 – 2020", role: "M.Sc. in Computer Science and Technology", org: "Xiamen University", place: "Xiamen, China", text: "Thesis: Detection and Classification of Rice Diseases using Image Processing Techniques." },
+    { kind: "edu", period: "2018 – 2018", role: "Software Engineer", org: "Summit Communication", place: "Dhaka, Bangladesh", text: "Built and monitored applications" },
+    { kind: "work", period: "2017 – 2018", role: "System Analyst", org: "Transcom Ltd.", place: "Dhaka, Bangladesh", text: "Led in-house development of web and Android applications and resolved root-level technical issues." },
     { kind: "work", period: "2015 – 2017", role: "Software Engineer", org: "Codespecies Ltd.", place: "Dhaka, Bangladesh", text: "Built web applications in ASP.NET (C#), collaborating with a Canadian team." },
     { kind: "teach", period: "2013 – 2016", role: "Teaching Assistant & Instructor", org: "Dept. of CSE, United International University", place: "Dhaka, Bangladesh", text: "Curriculum support and teaching in C, C# and Java courses." },
-    { kind: "edu", period: "2011 – 2015", role: "B.Sc. in Computer Science and Engineering", org: "United International University", place: "Dhaka, Bangladesh", text: "Thesis: Gender Factor Elimination Using Automatic Speech Recognition (Best Thesis, Fall 2015). CGPA 3.82 / 4.00." }
+    { kind: "edu", period: "2011 – 2015", role: "B.Sc. in Computer Science and Engineering", org: "United International University", place: "Dhaka, Bangladesh", text: "Thesis: Gender Factor Elimination Using Automatic Speech Recognition (Best Thesis, Fall 2015)" }
   ],
 
   awards: [

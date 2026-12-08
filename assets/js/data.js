@@ -8,7 +8,7 @@ window.SITE_DATA = {
   profile: {
     name: "Dr. Md Suzauddola",
     nameAlt: "苏加",
-    title: "Assistant Professor",
+    title: "Assistant Professor, CSE, UIU",
     // affiliation: "Department of Computer Science and Engineering, United International University (UIU)",
     location: "Dhaka, Bangladesh",
     photo: "assets/img/profile.png",

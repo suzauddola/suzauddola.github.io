@@ -28,7 +28,7 @@ window.SITE_DATA = {
       "Before my doctoral studies I spent several years in industry as a software engineer and systems analyst, building web and Android applications, and I have taught programming and computer vision courses in both Bangladesh and China."
     ],
     cvFile: "assets/Curriculum_Vitae.pdf", // upload your CV PDF with this name (optional)
-    email: "y.yes@live.com"
+    email: "suzauddola@cse.uiu.ac.bd"
   },
 
   // Shown as counters in the header. Update from Google Scholar occasionally.

@@ -57,9 +57,9 @@ window.SITE_DATA = {
   ],
 
   research: [
-    { icon: "eye", title: "Tiny Object Detection", text: "Finding very small targets — such as insect pests — in cluttered, high-resolution scenes with scalable detectors." },
+    // { icon: "eye", title: "Tiny Object Detection", text: "Finding very small targets — such as insect pests — in cluttered, high-resolution scenes with scalable detectors." },
     { icon: "leaf", title: "Agricultural AI", text: "Pest and crop-disease recognition models designed for real field conditions and multiple crop types." },
-    { icon: "medicine", title: "AI for Healthcare", text: "Analysis of clinical and medical image data using advanced deep learning model." },
+    { icon: "eye", title: "AI for Healthcare", text: "Analysis of clinical and medical image data using advanced deep learning model." },
     { icon: "layers", title: "Attention & Efficient Models", text: "Attention mechanisms and lightweight architectures (MobileNet-style) that run on practical hardware." },
     { icon: "shield", title: "Trustworthy, Practical AI", text: "Reliable visual perception systems that generalise beyond the lab and can be deployed responsibly." }
   ],

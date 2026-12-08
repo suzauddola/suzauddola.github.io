@@ -9,7 +9,7 @@ window.SITE_DATA = {
     name: "Dr. Md Suzauddola",
     nameAlt: "苏加",
     title: "Assistant Professor",
-    affiliation: "Department of Computer Science and Engineering, United International University (UIU)",
+    // affiliation: "Department of Computer Science and Engineering, United International University (UIU)",
     location: "Dhaka, Bangladesh",
     photo: "assets/img/profile.png",
     // Words cycled by the typing animation in the header

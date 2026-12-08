@@ -45,7 +45,7 @@ window.SITE_DATA = {
     { name: "ResearchGate", icon: "researchgate", url: "https://www.researchgate.net/profile/Md-Suzauddola" },
     { name: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/in/md-suzauddola-84003ab2/" },
     { name: "GitHub", icon: "github", url: "https://github.com/suzauddola" },
-    { name: "Email", icon: "mail", url: "mailto:y.yes@live.com" }
+    { name: "Email", icon: "mail", url: "mailto:suzauddola@cse.uiu.ac.bd" }
   ],
 
   // Newest first. Add a line here whenever something happens.

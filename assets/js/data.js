@@ -89,7 +89,7 @@ window.SITE_DATA = {
     { kind: "teach", period: "2023", role: "Teaching Assistant", org: "School of Informatics, Xiamen University", place: "Xiamen, China", text: "Curriculum development and teaching support for Computer Vision and C Programming." },
     { kind: "work", period: "2020", role: "Researcher (Computer Vision & NLP)", org: "Romantic (Xiamen) Information Technology Co. Ltd.", place: "Xiamen, China", text: "Implemented text, voice and image translation in an Android app." },
     { kind: "edu", period: "2018 – 2020", role: "M.Sc. in Computer Science and Technology", org: "Xiamen University", place: "Xiamen, China", text: "Thesis: Detection and Classification of Rice Diseases using Image Processing Techniques." },
-    { kind: "edu", period: "2018 – 2018", role: "System Engineer", org: "Summit Communication", place: "Dhaka, Bangladesh", text: "Built and monitored applications" },
+    { kind: "work", period: "2018 – 2018", role: "System Engineer", org: "Summit Communication", place: "Dhaka, Bangladesh", text: "Built and monitored applications" },
     { kind: "work", period: "2017 – 2018", role: "System Analyst", org: "Transcom Ltd.", place: "Dhaka, Bangladesh", text: "Led in-house development of web and Android applications and resolved root-level technical issues." },
     { kind: "work", period: "2015 – 2017", role: "Software Engineer", org: "Codespecies Ltd.", place: "Dhaka, Bangladesh", text: "Built web applications in ASP.NET (C#), collaborating with a Canadian team." },
     { kind: "teach", period: "2013 – 2016", role: "Teaching Assistant & Instructor", org: "Dept. of CSE, United International University", place: "Dhaka, Bangladesh", text: "Curriculum support and teaching in C, C# and Java courses." },
